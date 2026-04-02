@@ -29,3 +29,8 @@ Once installed, simply run the application:
 ```bash
 flutter run
 ```
+
+## Links to Google Drive and GitHub Repository
+
+https://drive.google.com/file/d/1nIS_gRY3xhISIm04U6jd3nx4UM6gEWdC/view?usp=sharing
+https://github.com/Victory-n/task_manager.git
